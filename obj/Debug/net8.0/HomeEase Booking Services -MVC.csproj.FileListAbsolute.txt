@@ -1,0 +1,3 @@
+C:\Users\Tejas Raut\Desktop\WebDev Coding_Workspace\MVC\HomeEase Booking Services-MVC  ( similar UrbanClap )\HomeEase Booking Services -MVC\HomeEase Booking Services -MVC\obj\Debug\net8.0\HomeEase Booking Services -MVC.csproj.AssemblyReference.cache
+C:\Users\Tejas Raut\Desktop\WebDev Coding_Workspace\MVC\HomeEase Booking Services-MVC  ( similar UrbanClap )\HomeEase Booking Services -MVC\HomeEase Booking Services -MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Tejas Raut\Desktop\WebDev Coding_Workspace\MVC\HomeEase Booking Services-MVC  ( similar UrbanClap )\HomeEase Booking Services -MVC\HomeEase Booking Services -MVC\obj\Debug\net8.0\HomeEase Booking Services -MVC.GeneratedMSBuildEditorConfig.editorconfig
